@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>air_quality</class>
+ <widget class="QWidget" name="air_quality">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>340</width>
+    <height>170</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QLabel" name="label1">
+   <property name="geometry">
+    <rect>
+     <x>11</x>
+     <y>11</y>
+     <width>45</width>
+     <height>19</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>风力图</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label2">
+   <property name="geometry">
+    <rect>
+     <x>92</x>
+     <y>11</y>
+     <width>45</width>
+     <height>19</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>风力值</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label3">
+   <property name="geometry">
+    <rect>
+     <x>173</x>
+     <y>11</y>
+     <width>39</width>
+     <height>19</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>PM图</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label4">
+   <property name="geometry">
+    <rect>
+     <x>254</x>
+     <y>11</y>
+     <width>39</width>
+     <height>19</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>PM值</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label5">
+   <property name="geometry">
+    <rect>
+     <x>11</x>
+     <y>89</y>
+     <width>45</width>
+     <height>19</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>湿度图</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label6">
+   <property name="geometry">
+    <rect>
+     <x>92</x>
+     <y>89</y>
+     <width>45</width>
+     <height>19</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>湿度值</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label7">
+   <property name="geometry">
+    <rect>
+     <x>173</x>
+     <y>89</y>
+     <width>45</width>
+     <height>19</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>空气质</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label8">
+   <property name="geometry">
+    <rect>
+     <x>254</x>
+     <y>89</y>
+     <width>75</width>
+     <height>19</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>空气质量值</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

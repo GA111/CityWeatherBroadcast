@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>450</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <widget class="search" name="widget1" native="true">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>10</y>
+      <width>761</width>
+      <height>51</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="condition" name="widget2" native="true">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>80</y>
+      <width>341</width>
+      <height>141</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="air_quality" name="widget3" native="true">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>250</y>
+      <width>341</width>
+      <height>171</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+   </widget>
+   <widget class="broadcast" name="widget4" native="true">
+    <property name="geometry">
+     <rect>
+      <x>370</x>
+      <y>70</y>
+      <width>411</width>
+      <height>351</height>
+     </rect>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>search</class>
+   <extends>QWidget</extends>
+   <header>search.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>condition</class>
+   <extends>QWidget</extends>
+   <header>condition.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>air_quality</class>
+   <extends>QWidget</extends>
+   <header location="global">air_quality.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>broadcast</class>
+   <extends>QWidget</extends>
+   <header location="global">broadcast.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>
